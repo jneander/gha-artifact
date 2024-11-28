@@ -1,0 +1,55 @@
+{
+  "requestId": "ecc9d010-75b4-4f27-a183-72fa4e27f01d",
+  "transactions": [
+    {
+      "id": "f26a0769-af61-4fb7-ad0c-e7344ef15fb2",
+      "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a",
+      "debug": {"userAction": "paste"},
+      "operations": [
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14c15871-6344-805b-b28c-cc57a1ae8001",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["properties", "title"],
+          "command": "set",
+          "args": [
+            [
+              "https://app.4thewords.com/writing/projects/details/153513",
+              [["a", "https://app.4thewords.com/writing/projects/details/153513"]]
+            ]
+          ]
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14c15871-6344-805b-b28c-cc57a1ae8001",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {
+            "last_edited_time": 1732833429792,
+            "last_edited_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "last_edited_by_table": "notion_user"
+          }
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "4b3af65a-8f3a-4966-8340-6ebd6232fee5",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {
+            "last_edited_time": 1732833429792,
+            "last_edited_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "last_edited_by_table": "notion_user"
+          }
+        }
+      ]
+    }
+  ]
+}
