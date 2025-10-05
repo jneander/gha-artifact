@@ -1,0 +1,166 @@
+{
+  "requestId": "cc111b56-68fd-4fef-828c-4df17e3925c8",
+  "transactions": [
+    {
+      "id": "77f57f25-678f-46b2-a0cb-0730bd4e8b0f",
+      "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a",
+      "debug": {"userAction": "embedMenuActions.insertedBlocks"},
+      "operations": [
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-8057-93dc-cade0fbfcae4",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["properties", "title"],
+          "command": "set",
+          "args": []
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "set",
+          "args": {
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "type": "bookmark",
+            "format": {},
+            "space_id": "3dd7f285-439f-4dec-92e6-3ffb1011b93a",
+            "created_time": 1732896108146,
+            "created_by_table": "notion_user",
+            "created_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3"
+          }
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {
+            "parent_id": "14c15871-6344-8040-a9c8-e5419868840b",
+            "parent_table": "block",
+            "alive": true
+          }
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14c15871-6344-8040-a9c8-e5419868840b",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["content"],
+          "command": "listAfter",
+          "args": {
+            "after": "14d15871-6344-8057-93dc-cade0fbfcae4",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8"
+          }
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-8057-93dc-cade0fbfcae4",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {"alive": false}
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14c15871-6344-8040-a9c8-e5419868840b",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["content"],
+          "command": "listRemove",
+          "args": {"id": "14d15871-6344-8057-93dc-cade0fbfcae4"}
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["format"],
+          "command": "update",
+          "args": {"bookmark_loading_ttl": 1732896108150}
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-8057-93dc-cade0fbfcae4",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {
+            "last_edited_time": 1732896108150,
+            "last_edited_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "last_edited_by_table": "notion_user"
+          }
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {
+            "last_edited_time": 1732896108150,
+            "last_edited_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "last_edited_by_table": "notion_user"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c809a100-abdc-4892-877d-be6c413d5d54",
+      "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a",
+      "debug": {"userAction": "bookmarkBlockActions.createBookmark"},
+      "operations": [
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["properties"],
+          "command": "update",
+          "args": {"link": [["https://www.inoreader.com/"]]}
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": ["properties", "title"],
+          "command": "set",
+          "args": [["https://www.inoreader.com/"]]
+        },
+        {
+          "pointer": {
+            "table": "block",
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "path": [],
+          "command": "update",
+          "args": {
+            "last_edited_time": 1732896108153,
+            "last_edited_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "last_edited_by_table": "notion_user"
+          }
+        }
+      ]
+    }
+  ]
+}

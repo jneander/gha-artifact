@@ -1,0 +1,41 @@
+{
+  "recordMap": {
+    "__version__": 3,
+    "block": {
+      "14d15871-6344-80c9-ab3e-ed5b9bc633e8": {
+        "spaceId": "3dd7f285-439f-4dec-92e6-3ffb1011b93a",
+        "value": {
+          "value": {
+            "id": "14d15871-6344-80c9-ab3e-ed5b9bc633e8",
+            "version": 11,
+            "type": "bookmark",
+            "properties": {
+              "link": [["https://www.inoreader.com/"]],
+              "title": [["Inoreader – Build your own newsfeed"]],
+              "description": [
+                [
+                  "With Inoreader, content comes to you the minute it's available. Follow websites, social media feeds, podcasts, blogs, and newsletters. Enjoy what's important to you, all in one place."
+                ]
+              ]
+            },
+            "format": {
+              "bookmark_icon": "https://www.inoreader.com/favicon.ico?v=8",
+              "bookmark_cover": "https://www.inoreader.com/images/landing/v2/og-images/og-image-default.png"
+            },
+            "created_time": 1732896108146,
+            "last_edited_time": 1732896108153,
+            "parent_id": "14c15871-6344-8040-a9c8-e5419868840b",
+            "parent_table": "block",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "542b65bd-b276-4401-8f57-4cbf3e24b9d3",
+            "space_id": "3dd7f285-439f-4dec-92e6-3ffb1011b93a"
+          },
+          "role": "editor"
+        }
+      }
+    }
+  }
+}

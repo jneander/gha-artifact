@@ -1,0 +1,12 @@
+name: Echo 1
+
+on: [push]
+
+jobs:
+  echo-1:
+    name: Echo 1
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Echo 1
+        run: echo "1!"
